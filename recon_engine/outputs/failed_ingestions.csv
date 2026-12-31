@@ -1,0 +1,2 @@
+file_path,source_format,error
+/home/claude/recon_engine/data/malformed_feed_20260714.csv,csv,No CSV column-mapping profile registered for bank 'UNKNOWNBANK'. Add one to BANK_CSV_PROFILES before ingesting this feed.

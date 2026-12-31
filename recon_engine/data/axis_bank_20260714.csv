@@ -1,0 +1,6 @@
+TxnDate,AccountNo,PaymentMode,UTR_RRN,DebitAmt,CreditAmt,Description
+14-07-2026,AXIS7788990011,NEFT,AXISNEFT001122,,64200.00,NEFT credit from Regional Distributor
+14-07-2026,AXIS7788990011,IMPS,AXISIMPS334455,9800.00,,IMPS payout to contractor
+14-07-2026,AXIS7788990011,NEFT,,32000.00,,NEFT debit no reference captured by core switch
+14-07-2026,AXIS7788990011,NEFT,AXISDUPREF9999,15000.00,,Vendor settlement batch A
+14-07-2026,AXIS7788990011,NEFT,AXISDUPREF9999,15000.00,,Vendor settlement batch A duplicate row

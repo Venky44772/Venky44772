@@ -1,0 +1,22 @@
+{
+  "batch_id": "9b9a7e90",
+  "run_date": "2026-07-14",
+  "totals": {
+    "bank_side_records": 17,
+    "ledger_side_records": 15,
+    "matched_pairs": 12,
+    "unmatched_exceptions": 8,
+    "match_rate_pct": 75.0,
+    "failed_ingestions": 1
+  },
+  "matches_by_stage": {
+    "EXACT": 10,
+    "REF_TOLERANT": 1,
+    "FUZZY": 1
+  },
+  "exceptions_by_type": {
+    "BANK_ONLY": 3,
+    "LEDGER_ONLY": 3,
+    "DUPLICATE_SUSPECT": 2
+  }
+}

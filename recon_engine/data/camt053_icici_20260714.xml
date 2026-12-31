@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Document xmlns="urn:iso:std:iso:20022:tech:xsd:camt.053.001.08">
+  <BkToCstmrStmt>
+    <Stmt>
+      <Id>ICICI-STMT-20260714</Id>
+      <Acct><Id><Othr><Id>ICIC0011223</Id></Othr></Id></Acct>
+      <Ntry>
+        <Amt Ccy="INR">88000.00</Amt>
+        <CdtDbtInd>CRDT</CdtDbtInd>
+        <BookgDt><Dt>2026-07-14</Dt></BookgDt>
+        <ValDt><Dt>2026-07-14</Dt></ValDt>
+        <NtryDtls>
+          <TxDtls>
+            <Refs><EndToEndId>ICICIRTGS7700011122</EndToEndId></Refs>
+            <RltdPties><Dbtr><Nm>Orion Logistics</Nm></Dbtr></RltdPties>
+            <RmtInf><Ustrd>RTGS settlement for freight contract</Ustrd></RmtInf>
+          </TxDtls>
+        </NtryDtls>
+      </Ntry>
+      <Ntry>
+        <Amt Ccy="INR">4599.50</Amt>
+        <CdtDbtInd>DBIT</CdtDbtInd>
+        <BookgDt><Dt>2026-07-14</Dt></BookgDt>
+        <ValDt><Dt>2026-07-14</Dt></ValDt>
+        <NtryDtls>
+          <TxDtls>
+            <Refs><EndToEndId>ICICICARD5544332211</EndToEndId></Refs>
+            <RltdPties><Cdtr><Nm>QuickMart POS</Nm></Cdtr></RltdPties>
+            <RmtInf><Ustrd>CARD POS purchase settlement</Ustrd></RmtInf>
+          </TxDtls>
+        </NtryDtls>
+      </Ntry>
+      <Ntry>
+        <Amt Ccy="INR">21000.00</Amt>
+        <CdtDbtInd>CRDT</CdtDbtInd>
+        <BookgDt><Dt>2026-07-14</Dt></BookgDt>
+        <ValDt><Dt>2026-07-14</Dt></ValDt>
+        <NtryDtls>
+          <TxDtls>
+            <Refs><EndToEndId>ICICIUPI9988001122</EndToEndId></Refs>
+            <RltdPties><Dbtr><Nm>Freelancer Payout</Nm></Dbtr></RltdPties>
+            <RmtInf><Ustrd>UPI collect request settlement, fee adjusted</Ustrd></RmtInf>
+          </TxDtls>
+        </NtryDtls>
+      </Ntry>
+      <Ntry>
+        <Amt Ccy="INR">150000.00</Amt>
+        <CdtDbtInd>DBIT</CdtDbtInd>
+        <BookgDt><Dt>2026-07-14</Dt></BookgDt>
+        <ValDt><Dt>2026-07-14</Dt></ValDt>
+        <NtryDtls>
+          <TxDtls>
+            <Refs><EndToEndId>ICICIRTGS3300998877</EndToEndId></Refs>
+            <RltdPties><Cdtr><Nm>Wrong-Amount-Test</Nm></Cdtr></RltdPties>
+            <RmtInf><Ustrd>RTGS payout, amount mismatch test case</Ustrd></RmtInf>
+          </TxDtls>
+        </NtryDtls>
+      </Ntry>
+    </Stmt>
+  </BkToCstmrStmt>
+</Document>
